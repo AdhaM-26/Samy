@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>To My Brother Sami💙</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(180deg,#05070f,#0d1322,#111827);
+color:white;
+overflow-x:hidden;
+}
+
+/* ========================= */
+/* STARS BACKGROUND */
+/* ========================= */
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background-image:
+radial-gradient(circle at 20% 30%, rgba(255,255,255,0.14) 1px, transparent 1px),
+radial-gradient(circle at 80% 70%, rgba(255,255,255,0.10) 1px, transparent 1px),
+radial-gradient(circle at 40% 80%, rgba(255,255,255,0.07) 1px, transparent 1px);
+background-size:180px 180px;
+animation:stars 45s linear infinite;
+pointer-events:none;
+z-index:0;
+}
+
+@keyframes stars{
+from{
+transform:translateY(0);
+}
+to{
+transform:translateY(-200px);
+}
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+/* ========================= */
+/* GENERAL */
+/* ========================= */
+
+section{
+padding:90px 20px;
+position:relative;
+z-index:2;
+}
+
+.section-title{
+font-size:42px;
+font-family:'Playfair Display',serif;
+text-align:center;
+margin-bottom:25px;
+}
+
+.section-sub{
+max-width:800px;
+margin:auto;
+text-align:center;
+line-height:1.9;
+color:#d7d7e9;
+margin-bottom:40px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 30px;
+border-radius:50px;
+text-decoration:none;
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.15);
+color:white;
+backdrop-filter:blur(10px);
+transition:0.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+background:rgba(255,255,255,0.15);
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero{
+min-height:100vh;
+padding-top:100px;
+padding-bottom:70px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.profile{
+width:220px;
+height:220px;
+border-radius:50%;
+object-fit:cover;
+object-position:center top;
+
+margin:auto;
+margin-bottom:25px;
+
+border:4px solid rgba(255,255,255,0.25);
+
+box-shadow:
+0 0 25px rgba(255,255,255,0.08),
+0 0 60px rgba(255,215,120,0.12);
+
+image-rendering:auto;
+
+transform:translateZ(0);
+backface-visibility:hidden;
+
+/* QUALITY */
+filter:contrast(1.03) brightness(1.02);
+}
+
+.hero h1{
+font-size:46px;
+line-height:1.25;
+}
+
+.hero p{
+margin-top:20px;
+font-size:21px;
+line-height:1.8;
+color:#d7d7e9;
+}
+
+/* ========================= */
+/* CARDS */
+/* ========================= */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:22px;
+max-width:1200px;
+margin:auto;
+}
+
+.card{
+background:rgba(255,255,255,0.06);
+border:1px solid rgba(255,255,255,0.08);
+padding:28px;
+border-radius:28px;
+backdrop-filter:blur(12px);
+transition:0.4s;
+box-shadow:0 10px 35px rgba(0,0,0,0.2);
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:rgba(255,255,255,0.10);
+}
+
+.card h3{
+margin-bottom:15px;
+font-size:22px;
+color:#f2d98b;
+}
+
+.card p{
+line-height:1.8;
+color:#ececff;
+}
+
+/* ========================= */
+/* CHAT */
+/* ========================= */
+
+.chat-box{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:14px;
+}
+
+.msg{
+padding:14px 20px;
+border-radius:20px;
+width:fit-content;
+max-width:85%;
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+}
+
+.msg.her{
+align-self:flex-start;
+}
+
+/* ========================= */
+/* TIMELINE */
+/* ========================= */
+
+.timeline{
+max-width:900px;
+margin:auto;
+position:relative;
+}
+
+.timeline::before{
+content:"";
+position:absolute;
+left:50%;
+top:0;
+width:2px;
+height:100%;
+background:rgba(255,255,255,0.15);
+}
+
+.timeline-item{
+width:50%;
+padding:20px 35px;
+position:relative;
+}
+
+.timeline-item:nth-child(odd){
+left:0;
+text-align:right;
+}
+
+.timeline-item:nth-child(even){
+left:50%;
+}
+
+.timeline-box{
+background:rgba(255,255,255,0.06);
+padding:22px;
+border-radius:24px;
+backdrop-filter:blur(10px);
+}
+
+.timeline-box h4{
+margin-bottom:10px;
+color:#f2d98b;
+}
+
+/* ========================= */
+/* CAROUSEL */
+/* ========================= */
+
+.carousel-wrap{
+width:100%;
+overflow:hidden;
+margin-top:40px;
+}
+
+.carousel-track{
+display:flex;
+gap:18px;
+width:max-content;
+will-change:transform;
+}
+
+.carousel-track img{
+width:220px;
+height:280px;
+object-fit:cover;
+border-radius:20px;
+transition:0.4s;
+}
+
+.carousel-track img:hover{
+transform:scale(1.04);
+}
+
+/* ========================= */
+/* ALIKE */
+/* ========================= */
+
+.alike-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:18px;
+max-width:1000px;
+margin:auto;
+}
+
+.alike-item{
+background:rgba(255,255,255,0.06);
+padding:18px;
+border-radius:18px;
+text-align:center;
+}
+
+/* ========================= */
+/* QUOTES */
+/* ========================= */
+
+.quote-cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+
+.quote{
+background:rgba(255,255,255,0.06);
+padding:25px;
+border-radius:24px;
+line-height:1.8;
+font-style:italic;
+}
+
+/* ========================= */
+/* HEARTS */
+/* ========================= */
+
+.hearts{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+margin-top:30px;
+}
+
+.heart{
+font-size:40px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.heart:hover{
+transform:scale(1.2);
+}
+
+#surpriseMsg{
+margin-top:30px;
+font-size:22px;
+text-align:center;
+color:#f2d98b;
+min-height:40px;
+}
+
+/* ========================= */
+/* LETTER */
+/* ========================= */
+
+.personal-letter{
+display:flex;
+justify-content:center;
+}
+
+.letter-container{
+background:rgba(255,255,255,0.06);
+border:1px solid rgba(255,255,255,0.08);
+backdrop-filter:blur(14px);
+max-width:850px;
+padding:50px 40px;
+border-radius:30px;
+}
+
+.letter-container h2{
+text-align:center;
+font-size:42px;
+margin-bottom:30px;
+color:#f2d98b;
+font-family:'Playfair Display',serif;
+}
+
+.letter-body p{
+line-height:2;
+margin-bottom:22px;
+color:#f1f1ff;
+}
+
+.letter-footer{
+margin-top:35px;
+text-align:right;
+font-size:22px;
+color:#f2d98b;
+}
+
+/* ========================= */
+/* FINAL */
+/* ========================= */
+
+.final{
+text-align:center;
+padding-bottom:120px;
+}
+
+.final h1{
+font-size:70px;
+font-family:'Playfair Display',serif;
+margin-bottom:25px;
+}
+
+.final p{
+max-width:800px;
+margin:auto;
+line-height:2;
+font-size:21px;
+color:#d7d7e9;
+}
+
+.final-quote{
+margin-top:30px;
+font-size:22px;
+letter-spacing:2px;
+color:#d4b16a;
+opacity:0.9;
+}
+
+/* ========================= */
+/* MUSIC */
+/* ========================= */
+
+.music-player{
+position:fixed;
+bottom:20px;
+right:20px;
+z-index:999;
+display:flex;
+align-items:center;
+gap:12px;
+padding:12px 16px;
+background:rgba(255,255,255,0.08);
+border-radius:50px;
+backdrop-filter:blur(12px);
+}
+
+.music-player button{
+width:38px;
+height:38px;
+border:none;
+border-radius:50%;
+background:#f2d98b;
+cursor:pointer;
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media(max-width:768px){
+
+section{
+padding:70px 18px;
+}
+
+.hero{
+min-height:100vh;
+padding-top:80px;
+padding-bottom:80px;
+}
+
+.profile{
+width:170px;
+height:175px;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+.hero p{
+font-size:17px;
+}
+
+.section-title{
+font-size:34px;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.timeline::before{
+left:10px;
+}
+
+.timeline-item,
+.timeline-item:nth-child(even),
+.timeline-item:nth-child(odd){
+width:100%;
+left:0;
+padding-left:35px;
+text-align:left;
+}
+
+.carousel-track img{
+width:160px;
+height:220px;
+}
+
+.alike-grid{
+grid-template-columns:1fr;
+}
+
+.quote-cards{
+grid-template-columns:1fr;
+}
+
+.final h1{
+font-size:42px;
+}
+
+.final p{
+font-size:17px;
+}
+
+.letter-container{
+padding:35px 22px;
+}
+
+.music-player{
+transform:scale(0.95);
+}
+
+}
+
+@media(max-width:480px){
+
+.hero h1{
+font-size:34px;
+}
+
+.section-title{
+font-size:28px;
+}
+
+.carousel-track img{
+width:140px;
+height:200px;
+}
+
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.footer-note{
+padding:30px 20px 50px;
+text-align:center;
+position:relative;
+z-index:2;
+}
+
+.footer-note p{
+font-size:20px;
+color:rgb(255, 255, 255);
+line-height:1.8;
+font-style:italic;
+letter-spacing:0.3px;
+}
+
+@media(max-width:768px){
+
+.footer-note p{
+font-size:13px;
+line-height:1.7;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+
+<div class="music-player">
+<p>Esma3 🎶</p>
+<button id="musicBtn">▶</button>
+<audio id="song" src="song.mp3"></audio>
+</div>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<img src="profile.jpeg" class="profile">
+
+<h1>To My Brother ♥️</h1>
+
+<p>
+You’ve done more for me than you realize.<br>
+And I genuinely believe you can become someone unforgettable.
+</p>
+
+<a href="#thanks" class="btn">Read This ⚡</a>
+
+</div>
+
+</section>
+
+<!-- THANKFUL -->
+
+<section id="thanks">
+
+<h2 class="section-title">Why I’m Thankful For You</h2>
+
+<p class="section-sub">
+Thank you for everything you’ve done for me.
+You probably don’t realize how much effort you give,
+how many responsibilities you carry,
+or how many times you helped without waiting for appreciation.
+W kont goz2 mohm mn takween shakhsyty w tr2ty.
+<br>
+W bgd ana fakhor enk akhoia 🤍
+</p>
+
+</section>
+
+<!-- RESPECT -->
+
+<section>
+
+<h2 class="section-title">Things I Respect About You</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🤍 Caring</h3>
+<p>
+You genuinely care about people,
+and that’s something rare nowadays.
+</p>
+</div>
+
+<div class="card">
+<h3>🤝 Your Loyalty</h3>
+<p>You genuinely stand beside the people you care about.</p>
+</div>
+
+<div class="card">
+<h3>👑 Your Presence</h3>
+<p>People love it when you’re around.</p>
+</div>
+
+<div class="card">
+<h3>🎧 Always Listening</h3>
+<p>
+You always know how to listen,
+understand,
+and make people feel heard.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CHAT -->
+
+<section>
+
+<h2 class="section-title">Things About You That Never Ends 😂</h2>
+
+<div class="chat-box">
+
+<div class="msg her">"Mateegy adeek 3la weshak matchen"</div>
+<div class="msg her">"Abyaaaad"</div>
+<div class="msg her">"Mateegy yla arnk 3al2a😂"</div>
+<div class="msg her">"Tarbeety😌"</div>
+<div class="msg her">"Ykhrbet khfet dmy😒"</div>
+<div class="msg her">"Mohammed Gamal😂"</div>
+<div class="msg her">"Voice notes +2 min🤦🏻‍♂️"</div>
+
+</div>
+
+</section>
+
+<!-- ALIKE -->
+
+<section>
+
+<h2 class="section-title">What We Are Alike In</h2>
+
+<div class="alike-grid">
+<div class="alike-item">🧠 Overthinking</div>
+<div class="alike-item">💪 Ambition (el tmoo7 7elw)</div>
+<div class="alike-item">⚡ Competitive Energy (bs bksb😂)</div>
+<div class="alike-item">🤝 Loyalty</div>
+<div class="alike-item">👑 Big Dreams</div>
+<div class="alike-item">🗣️ Way of Speaking</div>
+<div class="alike-item">😂 Jokes (bs ana dmy akhaf😂)</div>
+<div class="alike-item">🌍 Sociable</div>
+</div>
+
+</section>
+
+<!-- CAROUSEL -->
+
+<section>
+
+<h2 class="section-title">Built Different ⚡</h2>
+
+<div class="carousel-wrap">
+
+<div class="carousel-track" id="carouselTrack">
+
+<img src="1.jpeg">
+<img src="2.jpeg">
+<img src="3.jpeg">
+<img src="profile.jpeg">
+<img src="5.jpeg">
+<img src="6.jpeg">
+<img src="7.jpeg">
+<img src="8.jpeg">
+<img src="9.jpeg">
+
+</div> 
+
+</div>
+
+</section>
+
+<!-- UNTAPPED POTENTIAL -->
+
+<section>
+
+<h2 class="section-title">Your Untapped Potential 🚀</h2>
+
+<p class="section-sub">
+You still don’t fully realize how capable you really are.
+And honestly?
+That’s the scary part.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>⚡ You Can Become Dangerous</h3>
+<p>
+If you fully focus your energy and stop doubting yourself.
+</p>
+</div>
+
+<div class="card">
+<h3>🎯 You Think Too Small Sometimes</h3>
+<p>
+Your abilities are bigger than your comfort zone.
+</p>
+</div>
+
+<div class="card">
+<h3>🧱 Consistency Would Change Your Life</h3>
+<p>
+You already have the talent.
+You just need consistency.
+</p>
+</div>
+
+<div class="card">
+<h3>👑 You Can Lead</h3>
+<p>
+People naturally listen to you and respect your presence.
+</p>
+</div>
+
+<div class="card">
+<h3>⚔️ Hard Times Already Built You</h3>
+<p>
+You’re stronger than you think because of what you survived.
+</p>
+</div>
+
+<div class="card">
+<h3>🔥 You Have More In You</h3>
+<p>
+More discipline.
+More success.
+More greatness.
+More than you currently see.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- QUALITIES -->
+
+<section>
+
+<h2 class="section-title">Your Powerful Qualities</h2>
+
+<div class="cards">
+
+<div class="card">🧠 Smart Thinker</div>
+<div class="card">🤝 Loyal</div>
+<div class="card">🏆 Leader Energy</div>
+<div class="card">💪 Handles Pressure</div>
+<div class="card">👑 Respectable</div>
+<div class="card">🎯 Focused</div>
+<div class="card">🛡 Protective</div>
+<div class="card">🚀 Full Of Potential</div>
+
+</div>
+
+</section>
+
+<!-- DONE FOR ME -->
+
+<section>
+
+<h2 class="section-title">What You’ve Done For Me</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<div class="timeline-box">
+<h4>💬 You helped more than you realize</h4>
+<p>Sometimes even small things from you changed entire situations.</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-box">
+<h4>🛡 You were dependable</h4>
+<p>During difficult moments, your presence mattered.</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-box">
+<h4>⚡ You taught through actions</h4>
+<p>Not only words.</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-box">
+<h4>👑 You inspired me</h4>
+<p>More than you probably think.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- ADVICE -->
+
+<section>
+
+<h2 class="section-title">Advice That Could Change Your Life ⚡</h2>
+
+<p class="section-sub">
+Some reminders that could genuinely take you far in life.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>🕒 Discipline > Motivation</h3>
+<p>
+Motivation disappears.
+Discipline is what changes lives.
+</p>
+</div>
+
+<div class="card">
+<h3>📚 Keep Learning</h3>
+<p>
+Skills print money now.
+Never stop improving yourself.
+</p>
+</div>
+
+<div class="card">
+<h3>🧠 Protect Your Mind</h3>
+<p>
+Not every opinion deserves access to your brain.
+</p>
+</div>
+
+<div class="card">
+<h3>⚡ Take Risks Early</h3>
+<p>
+This is the best age to fail, learn, and grow.
+<br> Fe eh hnbky 3leh😂
+</p>
+</div>
+
+<div class="card">
+<h3>💪 Train Your Body</h3>
+<p>
+A strong body changes confidence, mindset, and discipline.
+</p>
+</div>
+
+<div class="card">
+<h3>👥 Choose Your Circle Carefully</h3>
+<p>
+The wrong environment destroys potential.
+</p>
+</div>
+
+<div class="card">
+<h3>🎯 Don’t Waste Your Potential</h3>
+<p>
+Most people never become who they could’ve been.
+Don’t be one of them.
+</p>
+</div>
+
+<div class="card">
+<h3>🚀 Stay Consistent</h3>
+<p>
+Small daily effort beats random motivation every time.
+</p>
+</div>
+
+<div class="card">
+<h3>🤲 Never Leave Your Prayers</h3>
+<p>
+No matter how lost, tired, or distracted life gets,
+always keep your prayers close.
+They bring peace, strength, and guidance when nothing else can.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FUTURE -->
+
+<section>
+
+<h2 class="section-title">The Future Version Of You</h2>
+
+<p class="section-sub">
+I genuinely believe you can become someone unforgettable.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>🏆 Successful</h3>
+<p>Not because of luck. Because you kept going.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Disciplined</h3>
+<p>The version of you that stops wasting energy.</p>
+</div>
+
+<div class="card">
+<h3>💪 Strong</h3>
+<p>Mentally and physically.</p>
+</div>
+
+<div class="card">
+<h3>🚀 Focused</h3>
+<p>You stop doubting yourself and start building.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- HEARTS -->
+
+<section>
+
+<h2 class="section-title">Things You Should Never Forget ❤️</h2>
+
+<div class="hearts">
+
+<span class="heart" data-msg="You’re capable of much more than you think 🚀">🔥</span>
+
+<span class="heart" data-msg="Your effort is appreciated 🤝">🤍</span>
+
+<span class="heart" data-msg="Hard times are building you ⚔️">⚔️</span>
+
+<span class="heart" data-msg="Your future can become huge 👑">👑</span>
+
+<span class="heart" data-msg="Never stop pushing forward 💪">💪</span>
+
+</div>
+
+<p id="surpriseMsg"></p>
+
+</section>
+
+<!-- QUOTES -->
+
+<section>
+
+<h2 class="section-title">Quote Wall</h2>
+
+<div class="quote-cards">
+
+<div class="quote">
+“Hard times build strong people.”
+</div>
+
+<div class="quote">
+“Discipline beats motivation.”
+</div>
+
+<div class="quote">
+“Pressure creates diamonds 💎”
+</div>
+
+<div class="quote">
+“Consistency changes lives.”
+</div>
+
+<div class="quote">
+“إنَّ اللهَ تعالى يُحِبُّ إذا عمِلَ أحدُكمْ عملًا أنْ يُتقِنَهُ”
+</div>
+
+<div class="quote">
+“خير القلوب احنها🤍”
+</div>
+
+</div>
+
+</section>
+
+<!-- LETTER -->
+
+<section class="personal-letter">
+
+<div class="letter-container">
+
+<h2>To My Brother</h2>
+
+<div class="letter-body">
+
+<p>
+I genuinely admire the way you handle things.
+You’ve done a lot for people without asking for recognition.
+And I hope one day you fully realize your own value.
+</p>
+
+<p>
+You have the ability to become someone unforgettable.
+Someone respected.
+Someone successful.
+Someone strong.
+</p>
+
+<p>
+But remember you have to change and try harder to be a better version of yourself.
+<br> And you must be committed to prayer🙏🏻.
+</p>
+
+<p>
+This website exists because I truly believe in your future.
+And because I’m genuinely proud of you.
+</p>
+
+</div>
+
+<div class="letter-footer">
+Always proud of you ♥️
+</div>
+
+</div>
+
+</section>
+
+<!-- FINAL -->
+
+<section class="final">
+
+<h1>Don’t Stop Halfway.</h1>
+
+<p>
+You’ve already survived difficult chapters.<br>
+You’ve already carried pressure.<br>
+You’ve already handled things most people couldn’t.<br><br>
+
+So don’t stop now.<br>
+
+Not before seeing what you can truly become.<br><br>
+
+The world still hasn’t seen your final form yet ⚡
+</p>
+
+<p class="final-quote">
+Built through pressure. Destined for more.
+</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer-note">
+
+<p>
+"Wenta 3aref ana maleesh fe el msha3er w el talzee2 dh<br>
+f mtgysh t7b fya khod el site wenta saket 😂"
+</p>
+
+<a href="#home" class="btn">
+Restart Journey ⚡
+</a>
+
+</footer>
+
+<script>
+
+/* MUSIC */
+
+const musicBtn = document.getElementById('musicBtn');
+const song = document.getElementById('song');
+
+let playing = false;
+
+musicBtn.addEventListener('click',()=>{
+
+if(!playing){
+song.play();
+musicBtn.innerHTML='⏸';
+playing=true;
+}else{
+song.pause();
+musicBtn.innerHTML='▶';
+playing=false;
+}
+
+});
+
+/* HEARTS */
+
+const hearts = document.querySelectorAll('.heart');
+const surpriseMsg = document.getElementById('surpriseMsg');
+
+hearts.forEach(heart=>{
+
+heart.addEventListener('click',()=>{
+
+surpriseMsg.innerHTML = heart.dataset.msg;
+
+});
+
+});
+
+/* CAROUSEL */
+
+const track = document.getElementById("carouselTrack");
+
+let position = 0;
+
+/* Faster on mobile */
+let speed = window.innerWidth <= 768 ? 1.4 : 0.6;
+
+let isPaused = false;
+
+const originalImages = Array.from(track.children);
+
+/* Clone images for infinite loop */
+originalImages.forEach(img => {
+
+const clone = img.cloneNode(true);
+track.appendChild(clone);
+
+});
+
+window.addEventListener("load", () => {
+
+let setWidth = 0;
+const gap = 18;
+
+originalImages.forEach(img => {
+
+setWidth += img.offsetWidth + gap;
+
+});
+
+function animate(){
+
+if(!isPaused){
+
+position -= speed;
+
+if(Math.abs(position) >= setWidth){
+position += setWidth;
+}
+
+track.style.transform = `translateX(${position}px)`;
+
+}
+
+requestAnimationFrame(animate);
+
+}
+
+animate();
+
+});
+
+/* ========================= */
+/* STOP ON PRESS / TOUCH */
+/* ========================= */
+
+track.addEventListener("mousedown", () => {
+isPaused = true;
+});
+
+track.addEventListener("mouseup", () => {
+isPaused = false;
+});
+
+track.addEventListener("mouseleave", () => {
+isPaused = false;
+});
+
+/* Mobile Touch */
+
+track.addEventListener("touchstart", () => {
+isPaused = true;
+});
+
+track.addEventListener("touchend", () => {
+isPaused = false;
+});
+
+/* SCROLL ANIMATION */
+
+const observer = new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity = 1;
+entry.target.style.transform = 'translateY(0px)';
+
+}
+
+});
+
+},{threshold:0.15});
+
+const animated = document.querySelectorAll(
+'.card,.timeline-box,.quote,.alike-item,.msg,.letter-container'
+);
+
+animated.forEach(el=>{
+
+el.style.opacity = 0;
+el.style.transform = 'translateY(40px)';
+el.style.transition = '0.8s';
+
+observer.observe(el);
+
+});
+
+</script>
+
+</body>
+</html>
